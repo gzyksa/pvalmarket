@@ -1,0 +1,141 @@
+{
+  "collections": {
+    "users": {
+      "id": "string",
+      "fullName": "string",
+      "email": "string",
+      "role": "string",
+      "avatarUrl": "string",
+      "createdAt": "string"
+    },
+    "products": {
+      "id": "string",
+      "platform_id": "string",
+      "title_en": "string",
+      "title_ar": "string",
+      "description_en": "string",
+      "description_ar": "string",
+      "rating": "number",
+      "delivery_time_en": "string",
+      "delivery_time_ar": "string",
+      "availability": "string",
+      "image": "string",
+      "packages": "array",
+      "faq": "array",
+      "reviews": "array",
+      "createdAt": "string"
+    },
+    "platforms": {
+      "id": "string",
+      "name": "string",
+      "icon_name": "string",
+      "color": "string",
+      "gradient": "string",
+      "description_en": "string",
+      "description_ar": "string"
+    },
+    "categories": {
+      "id": "string",
+      "nameEn": "string",
+      "nameAr": "string",
+      "iconName": "string"
+    },
+    "orders": {
+      "id": "string",
+      "userId": "string",
+      "fullName": "string",
+      "email": "string",
+      "total": "number",
+      "couponCode": "string",
+      "discountAmount": "number",
+      "finalTotal": "number",
+      "paymentNetwork": "string",
+      "walletAddress": "string",
+      "txid": "string",
+      "screenshotUrl": "string",
+      "status": "string",
+      "priority": "string",
+      "estimatedDelivery": "string",
+      "completedAt": "string",
+      "notes": "string",
+      "internalNotes": "string",
+      "createdAt": "string",
+      "delivery": "object",
+      "review": "object",
+      "conversation": "array",
+      "items": "array"
+    },
+    "orderItems": {
+      "orderId": "string",
+      "userId": "string",
+      "id": "string",
+      "serviceId": "string",
+      "serviceTitleEn": "string",
+      "serviceTitleAr": "string",
+      "platformName": "string",
+      "packageType": "string",
+      "packageName": "string",
+      "price": "number",
+      "quantity": "number",
+      "image": "string",
+      "createdAt": "string"
+    },
+    "paymentVerifications": {
+      "orderId": "string",
+      "userId": "string",
+      "paymentNetwork": "string",
+      "walletAddress": "string",
+      "txid": "string",
+      "screenshotUrl": "string",
+      "status": "string",
+      "createdAt": "string"
+    },
+    "supportTickets": {
+      "id": "string",
+      "userId": "string",
+      "userEmail": "string",
+      "subject": "string",
+      "department": "string",
+      "priority": "string",
+      "status": "string",
+      "messages": "array",
+      "createdAt": "string"
+    },
+    "messages": {
+      "ticketId": "string",
+      "sender": "string",
+      "message": "string",
+      "timestamp": "string"
+    },
+    "notifications": {
+      "userId": "string",
+      "textEn": "string",
+      "textAr": "string",
+      "createdAt": "string",
+      "read": "boolean"
+    },
+    "reviews": {
+      "serviceId": "string",
+      "id": "string",
+      "user": "string",
+      "rating": "number",
+      "comment": "string",
+      "date": "string",
+      "createdAt": "string"
+    },
+    "coupons": {
+      "code": "string",
+      "discount_percent": "number",
+      "description_en": "string",
+      "description_ar": "string",
+      "active": "boolean"
+    },
+    "analytics": {
+      "eventType": "string",
+      "userId": "string",
+      "orderId": "string",
+      "amount": "number",
+      "timestamp": "string"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "PVAL Market",
+  "description": "A premium modern digital marketplace for social media and account services with crypto payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
